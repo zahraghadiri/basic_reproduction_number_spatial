@@ -1,0 +1,14 @@
+{"parameters": {"net_size": 50000, "exp_k": 1, "net": "rgg", "t_rate": 1, "r_rate": 1.0, "n_rep": 100000}, "results": {"r_not": 0.5}}
+{"parameters": {"net_size": 50000, "exp_k": 2, "net": "rgg", "t_rate": 1, "r_rate": 1.0, "n_rep": 100000}, "results": {"r_not": 0.9374166666666667}}
+{"parameters": {"net_size": 50000, "exp_k": 3, "net": "rgg", "t_rate": 1, "r_rate": 1.0, "n_rep": 100000}, "results": {"r_not": 1.3247222222222224}}
+{"parameters": {"net_size": 50000, "exp_k": 4, "net": "rgg", "t_rate": 1, "r_rate": 1.0, "n_rep": 100000}, "results": {"r_not": 1.6708682291666668}}
+{"parameters": {"net_size": 50000, "exp_k": 5, "net": "rgg", "t_rate": 1, "r_rate": 1.0, "n_rep": 100000}, "results": {"r_not": 1.9828786458333334}}
+{"parameters": {"net_size": 50000, "exp_k": 6, "net": "rgg", "t_rate": 1, "r_rate": 1.0, "n_rep": 100000}, "results": {"r_not": 2.266611755952381}}
+{"parameters": {"net_size": 50000, "exp_k": 7, "net": "rgg", "t_rate": 1, "r_rate": 1.0, "n_rep": 100000}, "results": {"r_not": 2.526422477855726}}
+{"parameters": {"net_size": 50000, "exp_k": 8, "net": "rgg", "t_rate": 1, "r_rate": 1.0, "n_rep": 100000}, "results": {"r_not": 2.772978218105601}}
+{"parameters": {"net_size": 50000, "exp_k": 9, "net": "rgg", "t_rate": 1, "r_rate": 1.0, "n_rep": 100000}, "results": {"r_not": 3.003138221455539}}
+{"parameters": {"net_size": 50000, "exp_k": 10, "net": "rgg", "t_rate": 1, "r_rate": 1.0, "n_rep": 100000}, "results": {"r_not": 3.230602545352259}}
+{"parameters": {"net_size": 50000, "exp_k": 11, "net": "rgg", "t_rate": 1, "r_rate": 1.0, "n_rep": 100000}, "results": {"r_not": 3.4580180693977725}}
+{"parameters": {"net_size": 50000, "exp_k": 12, "net": "rgg", "t_rate": 1, "r_rate": 1.0, "n_rep": 100000}, "results": {"r_not": 3.4045970395207696}}
+{"parameters": {"net_size": 50000, "exp_k": 13, "net": "rgg", "t_rate": 1, "r_rate": 1.0, "n_rep": 100000}, "results": {"r_not": 2.7407964718198294}}
+{"parameters": {"net_size": 50000, "exp_k": 14, "net": "rgg", "t_rate": 1, "r_rate": 1.0, "n_rep": 100000}, "results": {"r_not": 1.2690853707098475}}

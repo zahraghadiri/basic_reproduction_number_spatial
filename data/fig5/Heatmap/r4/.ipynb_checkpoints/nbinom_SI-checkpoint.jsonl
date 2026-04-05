@@ -1,0 +1,2 @@
+{"parameters": {"net_size": 10000, "exp_k": 6, "dispersion": 4, "inv_temp": 0.16378937, "net": "nbinom", "t_rate": 1, "dynamic": "SI"}, "results": {"num_secondary_cases": [1, 4, 15, 51, 156, 368, 613, 885, 1191, 1358, 1415, 1197, 931, 614, 440, 263, 143, 62, 21, 5, 5, 1, 0]}}
+{"parameters": {"net_size": 10000, "exp_k": 6, "dispersion": 4, "inv_temp": 0.1, "net": "nbinom", "t_rate": 1, "dynamic": "SI"}, "results": {"num_secondary_cases": [1, 6, 21, 83, 217, 475, 856, 1202, 1446, 1400, 1189, 899, 622, 420, 287, 224, 179, 97, 51, 30, 13, 3, 1, 0]}}

@@ -1,0 +1,14 @@
+{"parameters": {"net_size": 50000, "exp_k": 1, "net": "rgg", "t_rate": 1, "r_rate": 0.01, "n_rep": 100000}, "results": {"r_not": 0.9900990099009901}}
+{"parameters": {"net_size": 50000, "exp_k": 2, "net": "rgg", "t_rate": 1, "r_rate": 0.01, "n_rep": 100000}, "results": {"r_not": 1.6149036212916401}}
+{"parameters": {"net_size": 50000, "exp_k": 3, "net": "rgg", "t_rate": 1, "r_rate": 0.01, "n_rep": 100000}, "results": {"r_not": 2.0587264042040694}}
+{"parameters": {"net_size": 50000, "exp_k": 4, "net": "rgg", "t_rate": 1, "r_rate": 0.01, "n_rep": 100000}, "results": {"r_not": 2.402201156758154}}
+{"parameters": {"net_size": 50000, "exp_k": 5, "net": "rgg", "t_rate": 1, "r_rate": 0.01, "n_rep": 100000}, "results": {"r_not": 2.6772822705720016}}
+{"parameters": {"net_size": 50000, "exp_k": 6, "net": "rgg", "t_rate": 1, "r_rate": 0.01, "n_rep": 100000}, "results": {"r_not": 2.9167931256551025}}
+{"parameters": {"net_size": 50000, "exp_k": 7, "net": "rgg", "t_rate": 1, "r_rate": 0.01, "n_rep": 100000}, "results": {"r_not": 3.103053186347511}}
+{"parameters": {"net_size": 50000, "exp_k": 8, "net": "rgg", "t_rate": 1, "r_rate": 0.01, "n_rep": 100000}, "results": {"r_not": 3.3034405328190375}}
+{"parameters": {"net_size": 50000, "exp_k": 9, "net": "rgg", "t_rate": 1, "r_rate": 0.01, "n_rep": 100000}, "results": {"r_not": 3.4847170586278273}}
+{"parameters": {"net_size": 50000, "exp_k": 10, "net": "rgg", "t_rate": 1, "r_rate": 0.01, "n_rep": 100000}, "results": {"r_not": 3.640660941295041}}
+{"parameters": {"net_size": 50000, "exp_k": 11, "net": "rgg", "t_rate": 1, "r_rate": 0.01, "n_rep": 100000}, "results": {"r_not": 3.7799997680882957}}
+{"parameters": {"net_size": 50000, "exp_k": 12, "net": "rgg", "t_rate": 1, "r_rate": 0.01, "n_rep": 100000}, "results": {"r_not": 3.6213280366905805}}
+{"parameters": {"net_size": 50000, "exp_k": 13, "net": "rgg", "t_rate": 1, "r_rate": 0.01, "n_rep": 100000}, "results": {"r_not": 2.8816262589080632}}
+{"parameters": {"net_size": 50000, "exp_k": 14, "net": "rgg", "t_rate": 1, "r_rate": 0.01, "n_rep": 100000}, "results": {"r_not": 1.3051432050453882}}
